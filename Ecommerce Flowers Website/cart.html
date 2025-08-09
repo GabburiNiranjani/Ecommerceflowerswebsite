@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cart | Clonify</title>
+  <link rel="stylesheet" href="cart.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Miniver&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="shortcut icon" href="images/fav-icon.png"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+  <header>
+    <div class="navbar">
+      <div class="logo">
+        <img src="images/logo.png" alt="logo">
+      </div>
+      <div class="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html">Category</a></li>
+          <li><a href="index.html">Shop</a></li>
+          <li><a href="index.html">Popular</a></li>
+          <li><a href="index.html">Recent</a></li>
+        </ul>
+      </div>
+      <div class="nav-btns">
+            <a href="javascript:void(0)" class="nav-search">
+                <svg xmlns="https://www.svgrepo.com/show/532555/search.svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            </a>
+            <a href="javascript:void(0)" class="nav-user">
+                <svg xmlns="https://www.svgrepo.com/show/532362/user.svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-user"><path d="M20.24 18.24A10 10 0 1 0 5.76 3.76a10 10 0 0 0 14.48 14.48z"></path><circle cx="12" cy="12" r="4"></circle></svg>
+            </a>
+            <a href="javascript:void(0)" class="nav-cart">
+                <svg xmlns="https://www.svgrepo.com/show/2000/shopping-cart.svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-shopping-cart"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 1.95 1.61h10.72a2 2 0 0 0 1.95-1.61L23 6H6"></path></svg>
+            </a>
+          </div>
+    </div>
+  </div>
+  </header>
+  <main class="cart-container">
+    <h1 class="cart-title">Cart</h1>
+    <p class="free-shipping-info">Shop for <strong>$34</strong> more to enjoy <strong>FREE Shipping</strong></p>
+    <div class="progress-bar"><div class="progress-fill"></div></div>
+    <section class="cart-items">
+      <div class="cart-row header">
+        <span>Product</span>
+        <span>Quantity</span>
+        <span>Price</span>
+        <span>Subtotal</span>
+      </div>
+      <div class="cart-row">
+        <div class="product-info">
+          <img src="images/p1.png" alt="product"/>
+          <div class="item">
+            <strong>Geranium Pot</strong>
+            <P>Discount 2%</P>
+            <button class="remove-btn">Remove</button>
+          </div>
+        </div>
+        <div class="qty-controls">
+          <button>-</button>
+          <span>1</span>
+          <button>+</button>
+          </div>
+          <span class="product-price">$30.00</span>
+         <span class="product-subtotal">$80.00</span>
+       
+      </div>
+      <div class="cart-row">
+        <div class="product-info">
+          <img src="images/p2.png" alt="product"/>
+          <div class="item">
+            <strong>Geranium Pot</strong>
+            <P>Discount 2%</P>
+            <button class="remove-btn">Remove</button>
+          </div>
+        </div>
+        <div class="qty-controls">
+          <button>-</button>
+          <span>1</span>
+          <button>+</button>
+          </div>
+          <span class="product-price">$30.00</span>
+         <span class="product-subtotal">$80.00</span> 
+      </div>
+      <div class="cart-row">
+        <div class="product-info">
+          <img src="images/p3.png" alt="product"/>
+          <div class="item">
+            <strong>Geranium Pot</strong>
+            <P>Discount 2%</P>
+            <button class="remove-btn">Remove</button>
+          </div>
+        </div>
+        <div class="qty-controls">
+    <button>-</button>
+    <span>1</span>
+    <button>+</button>
+  </div>
+  <span class="product-price">$30.00</span>
+  <span class="product-subtotal">$30.00</span> 
+    </div>
+      <div class="cart-row">
+        <div class="product-info">
+          <img src="images/p4.png" alt="product" />
+          <div class="item">
+            <strong>Orchids Pot</strong>
+            <p>Discount 10%</p>
+            <button class="remove-btn">Remove</button>
+          </div>
+        </div>
+        <div class="qty-controls">
+          <button>-</button>
+          <span>1</span>
+          <button>+</button>
+          </div>
+          <span class="product-price">$30.00</span>
+         <span class="product-subtotal">$80.00</span>
+      </div>
+      <div class="cart-row">
+        <div class="product-info">
+          <img src="images/p5.png" alt="product"/>
+          <div class="item">
+            <strong>Geranium Pot</strong>
+            <P>Discount 2%</P>
+            <button class="remove-btn">Remove</button>
+          </div>
+        </div>
+        <div class="qty-controls">
+          <button>-</button>
+          <span>1</span>
+          <button>+</button>
+          </div>
+          <span class="product-price">$30.00</span>
+         <span class="product-subtotal">$80.00</span>
+      </div>
+      <div class="cart-row">
+        <div class="product-info">
+          <img src="images/p6.png" alt="product"/>
+          <div class="item">
+            <strong>Geranium Pot</strong>
+            <P>Discount 2%</P>
+            <button class="remove-btn">Remove</button>
+          </div>
+        </div>
+        <div class="qty-controls">
+          <button>-</button>
+          <span>1</span>
+          <button>+</button>
+          </div>
+           <span class="product-price">$40.00</span>
+            <span class="product-subtotal">$110.00</span>
+        
+      </div>
+      <div class="cart-row">
+        <div class="product-info">
+          <img src="images/p7.png" alt="product"/>
+          <div class="item">
+            <strong>Geranium Pot</strong>
+            <P>Discount 2%</P>
+            <button class="remove-btn">Remove</button>
+          </div>
+        </div>
+        <div class="qty-controls">
+          <button>-</button>
+          <span>1</span>
+          <button>+</button>
+          </div>
+          <span class="product-price">$90.00</span>
+          <span class="product-subtotal">$120.00</span>
+      </div>
+      <div class="cart-row">
+        <div class="product-info">
+          <img src="images/p8.png" alt="product"/>
+          <div class="item">
+            <strong>Geranium Pot</strong>
+            <P>Discount 2%</P>
+            <button class="remove-btn">Remove</button>
+          </div>
+        </div>
+        <div class="qty-controls">
+          <button>-</button>
+          <span>1</span>
+          <button>+</button>
+         </div>
+          <span class="product-price">$30.00</span>
+         <span class="product-subtotal">$80.00</span>
+        
+      </div>
+      <div class="cart-row">
+        <div class="product-info">
+          <img src="images/p9.png" alt="product"/>
+          <div class="item">
+            <strong>Geranium Pot</strong>
+            <P>Discount 2%</P>
+            <button class="remove-btn">Remove</button>
+          </div>
+        </div>
+        <div class="qty-controls">
+          <button>-</button>
+          <span>1</span>
+          <button>+</button>
+          </div>
+          <span class="product-price">$30.00</span>
+         <span class="product-subtotal">$80.00</span>
+        
+      </div>
+      <div class="cart-row">
+        <div class="product-info">
+          <img src="images/p10.png" alt="product"/>
+          <div class="item">
+            <strong>Geranium Pot</strong>
+            <P>Discount 2%</P>
+            <button class="remove-btn">Remove</button>
+          </div>
+        </div>
+        <div class="qty-controls">
+    <button>-</button>
+    <span>1</span>
+    <button>+</button>
+  </div>
+  <span class="product-price">$30.00</span>
+  <span class="product-subtotal">$30.00</span>
+  </div>
+    </section>
+    <section class="cart-bottom">
+      <div class="coupon-box">
+        <strong>Have a coupon?</strong>
+        <p>Add your code for an instant cart discount</p>
+        <input type="text" placeholder="Input"/>
+        <button>Apply</button>
+      </div>
+      <div class="cart-summary">
+        <p><strong>Cart summary</strong></p>
+        <form id="shippingForm">
+    <div class="summary-line radio">
+      <span>
+        <input type="radio" id="ship-free" name="shipping" value="0" checked>
+        <label for="ship-free">Free shipping</label>
+      </span>
+      <span>$0.00</span>
+    </div>
+    <div class="summary-line radio">
+      <span>
+        <input type="radio" id="ship-express" name="shipping" value="15">
+        <label for="ship-express">Express shipping</label>
+      </span>
+      <span>+$15.00</span>
+    </div>
+  </form>
+        <div class="summary-line"><span>Subtotal</span><span id="subtotalAmount">$160.00</span></div>
+        <div class="summary-line total"><span>Total</span><span id="totalAmount">$160.00</span></div>
+        <button class="checkout-btn" id="checkoutBtn">Checkout</button>
+        <div id="successMsg" style="display:none;color:green;text-align:center;margin-top:12px;">Thank you for shopping!</div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-brand">
+      <div class="logos">
+      <img src="images/logo.png" alt="logo">
+      </div>
+    <p>Join our flower family exclusive deals <br>and updates await!</p>
+    <div class="footer-social">
+          <a href="#"><i class="fa fa-facebook-official"></i></a>
+          <a href="#"><i class="fa fa-instagram"></i></a>
+          <a href="#"><i class="fa fa-twitter"></i></a>
+          <a href="#"><i class="fa fa-whatsapp"></i></a>
+        </div>
+</div>
+    <div class="footer-links">
+      <div><strong>Product</strong><br/>Learn<br/>Plugins<br/>Gallery<br/>Pricing</div>
+      <div><strong>Information</strong><br/>Privacy<br/>Cookies<br/>Terms<br/>Security</div>
+      <div><strong>Support</strong><br/>Updates<br/>Discord<br/>Startups<br/>Contact</div>
+    </div>
+  </footer>
+  <script src="cart.js"></script>
+</body>
+</html>
+
+  
